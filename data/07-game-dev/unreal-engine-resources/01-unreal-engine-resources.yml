@@ -111,6 +111,8 @@ entries:
         - opensource-alt
       workflow:
         - lighting
+    stale: true
+    last_pushed: '2024-12-16'
   - name: Working with Data (Unreal Engine Learning)
     url: https://dev.epicgames.com/community/learning/tutorials/Gp9j/working-with-data-in-unreal-engine-data-tables-data-assets-uproperty-specifiers-and-more#howtomakeinstanceobjects
     added_at: '2026-04-19T17:15:03.000Z'
@@ -625,6 +627,8 @@ entries:
         - unreal-plugin
         - opensource-alt
     archived: true
+    stale: true
+    last_pushed: '2024-11-01'
   - name: ObjectDeliverer
     url: https://github.com/ayumax/ObjectDeliverer
     added_at: '2026-04-19T17:29:43.000Z'
@@ -754,6 +758,8 @@ entries:
       tech:
         - unreal-plugin
         - opensource-alt
+    stale: true
+    last_pushed: '2024-06-12'
   - name: VaRest
     url: https://github.com/ufna/VaRest
     added_at: '2026-04-19T17:29:43.000Z'
@@ -775,7 +781,6 @@ entries:
       tech:
         - unreal-plugin
         - opensource-alt
-    archived: true
   - name: Unreal.js
     url: https://github.com/ncsoft/Unreal.js
     added_at: '2026-04-19T17:29:43.000Z'
@@ -889,6 +894,8 @@ entries:
       tech:
         - unreal-plugin
         - opensource-alt
+    stale: true
+    last_pushed: '2024-06-26'
   - name: Street Map
     url: https://github.com/ue4plugins/StreetMap
     added_at: '2026-04-19T17:29:43.000Z'
