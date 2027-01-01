@@ -219,6 +219,8 @@ entries:
     url_status: ok
     dual_listed_in:
       - ai-ml-for-cg/3d-generation
+    stale: true
+    last_pushed: '2025-01-03'
   - name: TripoSR
     url: https://github.com/VAST-AI-Research/TripoSR
     added_at: '2026-04-16T19:59:30.000Z'

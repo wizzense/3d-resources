@@ -17,6 +17,8 @@ entries:
         - win
         - mac
         - linux
+    stale: true
+    last_pushed: '2024-12-16'
   - name: Pixal3D
     url: https://github.com/TencentARC/Pixal3D
     added_at: '2026-05-18T15:42:40.000Z'
@@ -74,6 +76,8 @@ entries:
         - win
         - mac
         - linux
+    stale: true
+    last_pushed: '2024-07-04'
   - name: Transforming 2D Images into 3D with AdaMPI
     url: https://notes.aimodels.fyi/transforming-2d-images-into-3d-with-the-adampi-ai-model/
     added_at: '2026-04-19T17:29:43.000Z'
